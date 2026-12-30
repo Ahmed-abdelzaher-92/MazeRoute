@@ -1,5 +1,7 @@
 # MazeRoute
 
+> **Superseded:** this is the first version, with five algorithms. The current one is [MazeRoute-Tasks](https://github.com/Ahmed-abdelzaher-92/MazeRoute-Tasks), which adds Greedy Best-First, an editable maze, a comparison table and a browser version.
+
 ## Problem Description
 
 Maze pathfinding involves navigating a grid from a **start position** to a **goal position**.  
